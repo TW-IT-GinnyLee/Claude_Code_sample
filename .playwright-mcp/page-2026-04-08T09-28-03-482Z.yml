@@ -1,0 +1,63 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a user profile card with avatar, name, role, stats (posts, followers, following), and a follow button
+            - img [ref=e58]
+          - generic [ref=e63]:
+            - img [ref=e66]
+            - generic [ref=e71]:
+              - paragraph [ref=e73]: This is a static response. You can place an Anthropic API key in the .env file to use the Anthropic API for component generation. Let me create an App.jsx file to display the component.
+              - generic [ref=e76]: str_replace_editor
+              - separator [ref=e77]
+              - paragraph [ref=e79]: I'll create a ProfileCard component for you.
+              - generic [ref=e82]: str_replace_editor
+              - separator [ref=e83]
+              - paragraph [ref=e85]: Now let me enhance the component with better styling.
+              - generic [ref=e88]: str_replace_editor
+              - separator [ref=e89]
+              - generic [ref=e90]:
+                - paragraph [ref=e91]: "Perfect! I've created:"
+                - list [ref=e92]:
+                  - listitem [ref=e93]:
+                    - strong [ref=e94]: ProfileCard.jsx
+                    - text: "- A fully-featured profile component"
+                  - listitem [ref=e95]:
+                    - strong [ref=e96]: App.jsx
+                    - text: "- The main app file that displays the component"
+                - paragraph [ref=e97]: The component is now ready to use. You can see the preview on the right side of the screen.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [active] [ref=e98]:
+        - generic [ref=f6e6]:
+          - generic [ref=f6e7]: AR
+          - generic [ref=f6e8]:
+            - heading "Alex Rivera" [level=2] [ref=f6e9]
+            - paragraph [ref=f6e10]: Senior Product Designer
+            - paragraph [ref=f6e11]: "@alexrivera"
+          - generic [ref=f6e12]:
+            - generic [ref=f6e13]:
+              - generic [ref=f6e14]: "248"
+              - generic [ref=f6e15]: Posts
+            - generic [ref=f6e16]:
+              - generic [ref=f6e17]: 12.4k
+              - generic [ref=f6e18]: Followers
+            - generic [ref=f6e19]:
+              - generic [ref=f6e20]: "381"
+              - generic [ref=f6e21]: Following
+          - button "Follow" [ref=f6e22] [cursor=pointer]
+  - alert [ref=e51]
