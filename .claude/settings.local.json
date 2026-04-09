@@ -2,5 +2,19 @@
   "permissions": {
     "allow": ["mcp__playwright"],
     "deny": []
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd c:/Users/ginny.lee/Documents/Claude_Code_sample && npx tsc --noEmit 2>&1 | head -50",
+            "statusMessage": "Checking TypeScript types..."
+          }
+        ]
+      }
+    ]
   }
 }
